@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>NEXORA AI BOOKING | Reserva inteligente</title>
+<meta name="description" content="La plataforma inteligente para descubrir negocios y reservar citas en Alcobendas y San Sebastián de los Reyes.">
+<style>
+:root{--gold:#d7b875;--bg:#101010;--panel:#191919;--muted:#aaa;--white:#f7f5ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,sans-serif}
+header{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #333;position:sticky;top:0;background:#101010f5;z-index:5}
+.logo{font-size:21px;font-weight:800;letter-spacing:2px}.logo span{color:var(--gold)}
+nav a{color:#ddd;text-decoration:none;margin-left:22px;font-size:14px}
+.btn{display:inline-block;background:var(--gold);color:#17130b;padding:14px 22px;border-radius:7px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.hero{padding:90px 7% 85px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#4a3b2040,transparent 65%)}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.08;margin:22px auto;max-width:850px}
+h1 span{color:var(--gold)}
+.hero p{color:#bbb;font-size:18px;line-height:1.7;max-width:650px;margin:0 auto 30px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+section{padding:65px 7%}
+.section-title{text-align:center;font-size:34px;margin:0 0 12px}
+.sub{text-align:center;color:var(--muted);line-height:1.6;margin:0 auto 35px;max-width:650px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;max-width:1100px;margin:auto}
+.card{background:var(--panel);border:1px solid #333;border-radius:12px;padding:24px}
+.card .symbol{font-size:29px}.card h3{margin:13px 0 8px}.card p{color:var(--muted);font-size:14px;line-height:1.6}
+.dark-section{background:#171717}
+.steps{max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.step{text-align:center;padding:20px}.number{color:var(--gold);font-size:30px;font-weight:bold}
+.price{max-width:430px;margin:auto;text-align:center;border:1px solid var(--gold);border-radius:15px;padding:32px;background:#1a1814}
+.price strong{font-size:45px;color:var(--gold)}
+.price p{color:#bbb;line-height:1.7}
+form{max-width:550px;margin:auto;background:var(--panel);padding:26px;border:1px solid #333;border-radius:12px}
+label{display:block;margin:14px 0 7px;color:#ddd;font-size:14px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #444;border-radius:7px;background:#101010;color:white;font:inherit}
+input:focus,select:focus,textarea:focus{outline:1px solid var(--gold)}
+form button{width:100%;margin-top:20px}
+.notice{font-size:12px;color:#999;line-height:1.5}
+footer{text-align:center;padding:35px 15px;border-top:1px solid #333;color:#999;font-size:13px}
+footer a{color:var(--gold)}
+@media(max-width:650px){nav a{margin-left:10px;font-size:12px}nav a:first-child{display:none}.hero{padding-top:65px}section{padding:52px 6%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">NEXORA <span>AI</span> BOOKING</div>
+ <nav>
+  <a href="#como">Cómo funciona</a>
+  <a href="#negocios">Negocios</a>
+  <a href="#registro">Registrarme</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero">
+ <div class="eyebrow">EL FUTURO DE LAS RESERVAS</div>
+ <h1>Todos tus negocios.<br><span>Una sola agenda.</span></h1>
+ <p>Descubre negocios de tu zona, encuentra el servicio que necesitas y solicita tu cita desde un único lugar. Fácil, rápido e inteligente.</p>
+ <div class="actions">
+  <a class="btn" href="#negocios">Descubrir la plataforma</a>
+  <a class="btn outline" href="#registro">Registrar mi negocio</a>
+ </div>
+ <p style="font-size:13px;margin-top:25px">Lanzamiento inicial: Alcobendas y San Sebastián de los Reyes</p>
+</section>
+
+<section id="negocios">
+ <h2 class="section-title">Un lugar para cada servicio</h2>
+ <p class="sub">Queremos reunir negocios locales de diferentes sectores para que sus clientes puedan encontrarlos fácilmente.</p>
+ <div class="grid">
+  <article class="card"><div class="symbol">💇</div><h3>Peluquería y belleza</h3><p>Peluquerías, barberías, estética y uñas.</p></article>
+  <article class="card"><div class="symbol">🩺</div><h3>Salud y bienestar</h3><p>Fisioterapia, nutrición y bienestar.</p></article>
+  <article class="card"><div class="symbol">🐾</div><h3>Mascotas</h3><p>Peluquería canina y servicios para mascotas.</p></article>
+  <article class="card"><div class="symbol">🚗</div><h3>Motor</h3><p>Talleres, mantenimiento y servicios del automóvil.</p></article>
+  <article class="card"><div class="symbol">🏋️</div><h3>Deporte</h3><p>Entrenadores, gimnasios y actividades.</p></article>
+  <article class="card"><div class="symbol">📚</div><h3>Clases y formación</h3><p>Academias, profesores y clases particulares.</p></article>
+ </div>
+</section>
+
+<section class="dark-section" id="como">
+ <h2 class="section-title">Reservar será así de fácil</h2>
+ <p class="sub">Una experiencia sencilla para clientes y negocios.</p>
+ <div class="steps">
+  <div class="step"><div class="number">01</div><h3>Encuentra</h3><p>Busca un negocio o servicio.</p></div>
+  <div class="step"><div class="number">02</div><h3>Elige</h3><p>Consulta sus servicios y horarios disponibles.</p></div>
+  <div class="step"><div class="number">03</div><h3>Solicita tu cita</h3><p>Envía tu solicitud de reserva al establecimiento.</p></div>
+ </div>
+</section>
+
+<section>
+ <h2 class="section-title">Crece con NEXORA</h2>
+ <p class="sub">Una plataforma pensada para ayudar a los negocios locales a gestionar sus citas y ganar visibilidad.</p>
+ <div class="price">
+  <div class="eyebrow">PLAN PARA NEGOCIOS</div>
+  <h3>Incorporación gratuita</h3>
+  <strong>39 €</strong><span> / mes</span>
+  <p>Alta inicial a 0 €<br>Perfil de negocio<br>Preparación de agenda propia<br>Herramientas de reservas<br>Asistente inteligente y WhatsApp en fases de activación</p>
+  <a class="btn" href="#registro">Quiero participar</a>
+ </div>
+</section>
+
+<section class="dark-section" id="registro">
+ <h2 class="section-title">Registra tu negocio</h2>
+ <p class="sub">Estamos reuniendo los primeros negocios piloto de Alcobendas y San Sebastián de los Reyes. Déjanos tus datos para solicitar tu incorporación.</p>
+ <form id="businessForm">
+  <label for="company">Nombre del negocio *</label>
+  <input id="company" required placeholder="Nombre de tu empresa">
+  <label for="owner">Persona de contacto *</label>
+  <input id="owner" required placeholder="Tu nombre">
+  <label for="email">Correo electrónico *</label>
+  <input id="email" type="email" required placeholder="correo@empresa.com">
+  <label for="phone">Teléfono / WhatsApp *</label>
+  <input id="phone" type="tel" required placeholder="Tu teléfono">
+  <label for="category">Sector *</label>
+  <select id="category" required>
+   <option value="">Selecciona tu sector</option>
+   <option>Belleza y estética</option><option>Salud y bienestar</option>
+   <option>Mascotas</option><option>Motor</option><option>Deporte</option>
+   <option>Formación</option><option>Hostelería</option><option>Otros</option>
+  </select>
+  <label for="city">Localidad *</label>
+  <select id="city" required>
+   <option value="">Selecciona localidad</option>
+   <option>Alcobendas</option><option>San Sebastián de los Reyes</option><option>Otra localidad</option>
+  </select>
+  <label for="details">¿Qué servicios ofreces?</label>
+  <textarea id="details" rows="3" placeholder="Cuéntanos un poco sobre tu negocio"></textarea>
+  <button class="btn" type="submit">Enviar solicitud de registro</button>
+  <p class="notice">Al enviar, se abrirá tu aplicación de correo para remitir la solicitud a NEXORA. Este formulario es una preinscripción y no crea todavía una cuenta ni una agenda. Consulta nuestra política de privacidad antes de facilitar datos.</p>
+ </form>
+</section>
+</main>
+
+<footer>
+ <div class="logo">NEXORA <span>AI</span> BOOKING</div>
+ <p>Una nueva forma de conectar negocios y clientes.</p>
+ <p>Contacto: <a href="mailto:infowebnexora@gmail.com">infowebnexora@gmail.com</a></p>
+ <p>© 2026 NEXORA AI BOOKING</p>
+</footer>
+
+<script>
+document.getElementById("businessForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const fields=["company","owner","email","phone","category","city","details"];
+ const labels=["Negocio","Contacto","Correo","Teléfono","Sector","Localidad","Servicios"];
+ let body="SOLICITUD DE INCORPORACIÓN A NEXORA AI BOOKING%0D%0A%0D%0A";
+ fields.forEach((id,i)=>{
+  body+=encodeURIComponent(labels[i]+": "+document.getElementById(id).value)+"%0D%0A";
+ });
+ window.location.href="mailto:infowebnexora@gmail.com?subject="+encodeURIComponent("Nueva solicitud de negocio - NEXORA")+"&body="+body;
+});
+</script>
+</body>
+</html>
